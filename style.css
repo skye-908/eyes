@@ -1,0 +1,9 @@
+:root { color-scheme: dark; }
+body { margin: 0; background: #172e12; color: #e8f5dc; font: 16px/1.7 system-ui, -apple-system, "Segoe UI", "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }
+a { color: #8fd13a; }
+h1 { color: #8fd13a; font-size: 2rem; margin: 16px 0 4px; }
+h2 { color: #8fd13a; font-size: 1.2rem; margin-top: 32px; }
+.logo { width: 96px; height: auto; }
+.muted { color: #a9c79a; }
+footer { margin-top: 48px; font-size: .9rem; color: #a9c79a; }
